@@ -52,7 +52,8 @@ html {
   scroll-behavior: smooth;
   margin: 0;
   padding: 0;
-  background-color: #FFFFF0; /* Match header background */
+  background-color: #FFFFF0;
+  /* Match header background */
 }
 
 body {
@@ -85,7 +86,8 @@ button {
 }
 
 .section {
-  padding: 0; /* Remove padding - divider handles spacing */
+  padding: 0;
+  /* Remove padding - divider handles spacing */
   background: #FFFFF0;
   color: #111111;
   position: relative;
@@ -98,16 +100,19 @@ button {
 
 /* Section divider arrows - only visible on desktop */
 .section-divider {
-  display: block; /* Show divider in all views, including mobile */
+  display: block;
+  /* Show divider in all views, including mobile */
   width: 100%;
   text-align: center;
-  padding: 24px 0; /* Base mobile spacing - will be overridden in media queries */
+  padding: 24px 0;
+  /* Base mobile spacing - will be overridden in media queries */
 }
 
 .section-divider::before {
   content: "";
   display: inline-block;
-  width: 160px; /* Smaller for mobile base */
+  width: 160px;
+  /* Smaller for mobile base */
   height: 16px;
   background-image: url('divider/divider_sections.webp');
   background-size: contain;
@@ -117,26 +122,37 @@ button {
 }
 
 @media (min-width: 1024px) {
+
   /* Specific styling for solution section title to keep on one line in web view */
   #solution .section-intro h2 {
     white-space: nowrap;
-    text-align: center !important; /* Force center in web view */
-    margin: 0 auto 20px; /* Center with auto margins */
-    width: 100%; /* Ensure full width */
-    display: block; /* Block element for proper centering */
-    max-width: 100%; /* Prevent overflow */
+    text-align: center !important;
+    /* Force center in web view */
+    margin: 0 auto 20px;
+    /* Center with auto margins */
+    width: 100%;
+    /* Ensure full width */
+    display: block;
+    /* Block element for proper centering */
+    max-width: 100%;
+    /* Prevent overflow */
   }
-  
+
   /* Service card titles on one line in web view */
   .service-card h3 {
     white-space: nowrap;
   }
-  
+
+  /* Allow the long Services headline to span wider */
+  #services .section-intro {
+    max-width: 1000px;
+  }
+
   /* Keep "Design & Fertigung" on one line in web view */
   #process .process-step h3 br {
     display: none;
   }
-  
+
   /* Center hero subtitle in web view */
   .hero-subtitle {
     margin: 0 auto;
@@ -152,7 +168,7 @@ button {
     padding-right: 20px;
     gap: 0;
   }
-  
+
   /* Ensure 3 lines in web view - centered with less spacing */
   .hero-subtitle-line-1,
   .hero-subtitle-line-2,
@@ -163,121 +179,141 @@ button {
     margin: 0;
     line-height: 1.2;
   }
-  
+
   /* Prevent line break on first line in web view and center it */
   .hero-subtitle-line-1 {
     white-space: nowrap;
   }
-  
+
   .web-only {
     display: inline;
   }
-  
+
   /* Show web-only line breaks, hide mobile-only line breaks */
   .web-only {
     display: inline;
   }
-  
+
   .mobile-only {
     display: none;
   }
 
   /* Hero bullet points: bigger on web view */
   .hero-bullets {
-    margin-top: 94px; /* Increased spacing from hero section */
+    margin-top: 94px;
+    /* Increased spacing from hero section */
   }
 
   .hero-bullet-icon {
-    width: 46px; /* Larger on desktop */
+    width: 46px;
+    /* Larger on desktop */
     height: 46px;
   }
 
   .hero-bullet-icon svg {
-    width: 26px; /* Larger on desktop */
+    width: 26px;
+    /* Larger on desktop */
     height: 26px;
   }
 
   .hero-bullet-headline {
-    font-size: 20px; /* Larger on desktop */
+    font-size: 20px;
+    /* Larger on desktop */
   }
 
   .hero-bullet-subtitle {
-    font-size: 17px; /* Larger on desktop */
+    font-size: 17px;
+    /* Larger on desktop */
   }
 
   .hero-bullet-header {
-    gap: 10px; /* Larger gap on desktop */
+    gap: 10px;
+    /* Larger gap on desktop */
   }
 
   .hero-bullet-item {
-    gap: 8px; /* Larger gap on desktop */
+    gap: 8px;
+    /* Larger gap on desktop */
   }
-  
+
   /* Sections with equal spacing - divider handles the gap between sections */
   .section {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section:first-of-type {
-    padding-top: 0; /* No padding-top - hero margin-bottom handles spacing */
+    padding-top: 0;
+    /* No padding-top - hero margin-bottom handles spacing */
   }
-  
+
   /* Hero section bottom spacing - doubled */
   .hero {
-    margin-bottom: 192px; /* Doubled: 96px * 2 = 192px */
+    margin-bottom: 192px;
+    /* Doubled: 96px * 2 = 192px */
   }
-  
+
   .section-alt {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section-contact {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   /* Contact section is the last section, so it needs bottom padding */
   .section-contact:last-of-type {
-    padding-bottom: 192px; /* Doubled: 96px * 2 = 192px */
-    margin-bottom: 48px; /* Standard spacing for footer */
+    padding-bottom: 192px;
+    /* Doubled: 96px * 2 = 192px */
+    margin-bottom: 48px;
+    /* Standard spacing for footer */
   }
-  
+
   /* Divider is placed exactly in the middle between sections with equal spacing */
   .section-divider {
     display: block;
     text-align: center;
     margin: 0 auto;
-    padding: 96px 0; /* Doubled: 48px * 2 = 96px - equal spacing above and below divider */
+    padding: 96px 0;
+    /* Doubled: 48px * 2 = 96px - equal spacing above and below divider */
     width: 100%;
   }
-  
+
   .section-divider::before {
     content: "";
     display: inline-block;
-    width: 200px; /* Medium size - not too big */
-    height: 20px; /* Medium height */
+    width: 200px;
+    /* Medium size - not too big */
+    height: 20px;
+    /* Medium height */
     background-image: url('divider/divider_sections.webp');
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
-    opacity: 0.6; /* Subtle - not taking too much visual focus */
+    opacity: 0.6;
+    /* Subtle - not taking too much visual focus */
   }
-  
+
   /* Last section needs bottom padding */
   .section:last-of-type {
-    padding-bottom: 192px; /* Doubled: 96px * 2 = 192px */
+    padding-bottom: 192px;
+    /* Doubled: 96px * 2 = 192px */
   }
-  
+
   .section-alt:last-of-type {
-    padding-bottom: 192px; /* Doubled: 96px * 2 = 192px */
+    padding-bottom: 192px;
+    /* Doubled: 96px * 2 = 192px */
   }
-  
+
   /* Make before-after image 50% smaller in web view */
   .before-after-single-image {
     max-width: 50%;
     margin-left: auto;
     margin-right: auto;
   }
-  
+
   .container {
     max-width: 1120px;
     margin: 0 auto;
@@ -288,12 +324,14 @@ button {
 
 .section-alt {
   background: #FFFFF0;
-  padding: inherit; /* Gleiche Abstände wie .section */
+  padding: inherit;
+  /* Gleiche Abstände wie .section */
 }
 
 .section-intro {
   max-width: 720px;
-  margin: 0 auto 48px; /* Consistent spacing for all section intros */
+  margin: 0 auto 48px;
+  /* Consistent spacing for all section intros */
   text-align: center;
   position: relative;
 }
@@ -306,9 +344,11 @@ button {
   align-items: center;
   justify-content: center;
   font-size: 0;
-  background: rgba(0, 51, 36, 0.1); /* CI EMERALD with opacity */
+  background: rgba(0, 51, 36, 0.1);
+  /* CI EMERALD with opacity */
   border-radius: 50%;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   position: relative;
 }
 
@@ -317,7 +357,8 @@ button {
   content: "";
   width: 20px;
   height: 20px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
   background: transparent;
   position: absolute;
@@ -334,7 +375,8 @@ button {
   transform: translateX(-50%);
   width: 2px;
   height: 6px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-top: none;
   border-radius: 0 0 2px 2px;
   background: transparent;
@@ -370,7 +412,8 @@ button {
   content: "";
   width: 24px;
   height: 24px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 50%;
   background: transparent;
   position: absolute;
@@ -383,7 +426,8 @@ button {
   content: "";
   width: 12px;
   height: 12px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 50%;
   background: transparent;
   position: absolute;
@@ -396,7 +440,8 @@ button {
   content: "";
   width: 20px;
   height: 16px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-bottom: none;
   border-radius: 4px 4px 0 0;
   background: transparent;
@@ -410,7 +455,8 @@ button {
   content: "";
   width: 6px;
   height: 8px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-top: none;
   background: transparent;
   position: absolute;
@@ -424,7 +470,8 @@ button {
   content: "";
   width: 20px;
   height: 16px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 0 50% 50% 0;
   background: transparent;
   position: absolute;
@@ -437,7 +484,8 @@ button {
   content: "";
   width: 20px;
   height: 20px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 50%;
   background: transparent;
   position: absolute;
@@ -450,7 +498,8 @@ button {
   content: "";
   width: 6px;
   height: 6px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 50%;
   background: transparent;
   position: absolute;
@@ -463,7 +512,8 @@ button {
   content: "";
   width: 18px;
   height: 18px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   background: transparent;
   position: absolute;
   top: 50%;
@@ -475,7 +525,8 @@ button {
   content: "";
   width: 2px;
   height: 8px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-bottom: none;
   background: transparent;
   position: absolute;
@@ -493,9 +544,11 @@ button {
   justify-content: center;
   font-size: 20px;
   font-weight: 600;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   font-family: "Manrope", system-ui, sans-serif;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 50%;
   background: transparent;
   position: absolute;
@@ -508,7 +561,8 @@ button {
   content: "";
   width: 20px;
   height: 14px;
-  border: 2px solid #003324; /* CI EMERALD */
+  border: 2px solid #003324;
+  /* CI EMERALD */
   border-radius: 2px;
   background: transparent;
   position: absolute;
@@ -536,12 +590,16 @@ button {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   font-size: 48px;
-  margin: 0 auto 20px; /* Center with auto margins */
+  margin: 0 auto 20px;
+  /* Center with auto margins */
   line-height: 1.15;
   color: #4C4037;
-  text-align: center !important; /* Force center the headline */
-  width: 100%; /* Ensure full width for centering */
-  display: block; /* Block element for proper centering */
+  text-align: center !important;
+  /* Force center the headline */
+  width: 100%;
+  /* Ensure full width for centering */
+  display: block;
+  /* Block element for proper centering */
 }
 
 
@@ -555,10 +613,12 @@ button {
 .section-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  gap: 32px; /* Consistent grid gap */
+  gap: 32px;
+  /* Consistent grid gap */
   align-items: center;
   justify-items: center;
-  margin-top: 0; /* Remove any inconsistent margins */
+  margin-top: 0;
+  /* Remove any inconsistent margins */
 }
 
 .section-text h2 {
@@ -599,9 +659,12 @@ button {
   align-items: center;
   justify-content: center;
   font-size: 0;
-  background: rgba(0, 51, 36, /* CI EMERALD */ 0.1);
+  background: rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.1);
   border-radius: 50%;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   position: relative;
 }
 
@@ -627,12 +690,17 @@ button {
   width: 100%;
   z-index: 50;
   background: #FFFFF0 !important;
-  color: #003324; /* CI EMERALD */
-  box-shadow: 0 2px 20px rgba(0, 51, 36, /* CI EMERALD */ 0.1);
+  color: #003324;
+  /* CI EMERALD */
+  box-shadow: 0 2px 20px rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.1);
   background-image: none !important;
   margin: 0;
   padding: 0;
-  border-bottom: 1px solid rgba(0, 51, 36, /* CI EMERALD */ 0.1);
+  border-bottom: 1px solid rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.1);
 }
 
 .site-header::before,
@@ -663,16 +731,18 @@ button {
 }
 
 .brand-logo-wrapper {
-  height: 38px; /* Increased to avoid cutting JUMA at the top */
+  height: 50px;
+  /* Increased to ensure logo isn't cut off */
   width: 105px;
   background-image: url('logos/Wordmark.webp?v=4');
   background-size: 105px auto;
-  background-position: center bottom;
+  background-position: center;
   background-repeat: no-repeat;
   display: block;
   overflow: hidden;
   position: relative;
-  filter: none; /* Logo in original green color */
+  filter: none;
+  /* Logo in original green color */
 }
 
 .main-nav {
@@ -689,7 +759,8 @@ button {
 }
 
 .main-nav a {
-  font-size: 10.35px; /* 15% bigger: 9px * 1.15 = 10.35px */
+  font-size: 10.35px;
+  /* 15% bigger: 9px * 1.15 = 10.35px */
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #000000;
@@ -704,7 +775,8 @@ button {
   bottom: 0;
   width: 0;
   height: 1px;
-  background: #003324; /* CI EMERALD */
+  background: #003324;
+  /* CI EMERALD */
   transition: width 0.24s ease;
 }
 
@@ -728,11 +800,13 @@ button {
 }
 
 .main-nav .btn::after {
-  display: none; /* Remove underline effect */
+  display: none;
+  /* Remove underline effect */
 }
 
 .main-nav .btn:hover::after {
-  display: none; /* Remove underline effect on hover */
+  display: none;
+  /* Remove underline effect on hover */
 }
 
 .burger {
@@ -740,7 +814,9 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 999px;
-  border: 1px solid rgba(0, 51, 36, /* CI EMERALD */ 0.2);
+  border: 1px solid rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.2);
   background: rgba(255, 255, 240, 0.8);
   backdrop-filter: blur(10px);
   flex-direction: column;
@@ -755,7 +831,8 @@ button {
 .burger-line {
   height: 2px;
   border-radius: 1px;
-  background: #003324; /* CI EMERALD */
+  background: #003324;
+  /* CI EMERALD */
   transition: width 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), transform 0.25s ease, opacity 0.2s ease;
 }
 
@@ -772,10 +849,16 @@ button {
 }
 
 .burger:hover {
-  background: rgba(0, 51, 36, /* CI EMERALD */ 0.1);
-  border-color: rgba(0, 51, 36, /* CI EMERALD */ 0.4);
+  background: rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.1);
+  border-color: rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.4);
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(0, 51, 36, /* CI EMERALD */ 0.15);
+  box-shadow: 0 4px 12px rgba(0, 51, 36,
+      /* CI EMERALD */
+      0.15);
 }
 
 .burger:hover .burger-line {
@@ -806,7 +889,8 @@ button {
   transform: translateY(-100%);
   transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
   z-index: 9;
-  display: none !important; /* Hide by default - only show when .is-open class is added */
+  display: none !important;
+  /* Hide by default - only show when .is-open class is added */
   visibility: hidden !important;
   opacity: 0 !important;
   pointer-events: none !important;
@@ -819,28 +903,34 @@ button {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  align-items: center; /* Center all menu options */
-  text-align: center; /* Center text */
+  align-items: center;
+  /* Center all menu options */
+  text-align: center;
+  /* Center text */
 }
 
 .mobile-nav li {
   width: 100%;
-  text-align: center; /* Center each list item */
+  text-align: center;
+  /* Center each list item */
 }
 
 .mobile-nav a {
   display: block;
   padding: 10px 4px;
   color: #000000;
-  font-size: 10.35px; /* 15% bigger: 9px * 1.15 = 10.35px */
+  font-size: 10.35px;
+  /* 15% bigger: 9px * 1.15 = 10.35px */
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-align: center; /* Center text */
+  text-align: center;
+  /* Center text */
 }
 
 .mobile-nav-cta {
   padding: 0 24px 24px;
-  text-align: center; /* Center CTA button */
+  text-align: center;
+  /* Center CTA button */
   width: 100%;
 }
 
@@ -866,13 +956,16 @@ button {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  background-color: #000000; /* Fallback background */
-  margin-bottom: 48px; /* Consistent spacing to match divider spacing */
+  background-color: #000000;
+  /* Fallback background */
+  margin-bottom: 48px;
+  /* Consistent spacing to match divider spacing */
 }
 
 /* Dark hero variant - text in black */
 .hero-dark .hero-title-main {
-  color: #000000;
+  color: #1A1A1A;
+  /* Anthracite Black */
   text-shadow: 0 1px 10px rgba(255, 255, 240, 0.3);
 }
 
@@ -887,7 +980,8 @@ button {
 }
 
 .hero-dark .hero-subtitle {
-  color: #003324; /* CI EMERALD - same green as CTA button */
+  color: #003324;
+  /* CI EMERALD - same green as CTA button */
   text-shadow: 0 1px 5px rgba(255, 255, 240, 0.2);
 }
 
@@ -907,7 +1001,8 @@ button {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 240, 0.8); /* 80% opacity with branding color */
+  background: rgba(255, 255, 240, 0.8);
+  /* 80% opacity with branding color */
   z-index: 1;
   display: block;
 }
@@ -917,10 +1012,12 @@ button {
   z-index: 2;
   flex: 1;
   display: flex;
-  align-items: center; /* Center content vertically */
+  align-items: center;
+  /* Center content vertically */
   justify-content: center;
   padding: 0;
-  padding-top: calc(5vh - 15vh); /* Move up 15%: 5vh - 15vh = -10vh */
+  padding-top: calc(5vh - 15vh);
+  /* Move up 15%: 5vh - 15vh = -10vh */
   padding-bottom: 10vh;
 }
 
@@ -928,18 +1025,22 @@ button {
   position: relative;
   z-index: 2;
   padding: 40px 20px;
-  max-width: 1400px; /* Increased to allow one line title and perfect centering */
+  max-width: 1400px;
+  /* Increased to allow one line title and perfect centering */
   text-align: center;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-height: 100%; /* Ensure full height for spacing */
-  justify-content: space-between; /* Space elements evenly, push subtitle to bottom */
+  min-height: 100%;
+  /* Ensure full height for spacing */
+  justify-content: space-between;
+  /* Space elements evenly, push subtitle to bottom */
 }
 
 .hero-monogram {
-  margin-bottom: 32px; /* Consistent spacing */
+  margin-bottom: 32px;
+  /* Consistent spacing */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -948,16 +1049,22 @@ button {
 }
 
 .hero-monogram img {
-  height: 50px; /* Fixed height */
-  width: auto; /* Maintain aspect ratio */
-  max-width: none; /* Remove max-width constraint */
-  filter: brightness(0); /* Make monogram black to match hero text */
-  margin: 0 auto; /* Center the image */
+  height: 50px;
+  /* Fixed height */
+  width: auto;
+  /* Maintain aspect ratio */
+  max-width: none;
+  /* Remove max-width constraint */
+  filter: brightness(0);
+  /* Make monogram black to match hero text */
+  margin: 0 auto;
+  /* Center the image */
 }
 
 .btn.secondary-light {
   background: rgba(255, 255, 240, 0.9);
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(0, 51, 36, 0.3);
@@ -965,13 +1072,15 @@ button {
 }
 
 .btn.secondary-light .btn-icon {
-  color: #003324; /* Green icon on light button */
+  color: #003324;
+  /* Green icon on light button */
 }
 
 .btn.secondary-light:hover {
   background: #FFFFF0;
   border-color: rgba(0, 51, 36, 0.6);
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   transform: translateY(-1px);
 }
 
@@ -980,12 +1089,16 @@ button {
   font-weight: 400;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  font-size: 54px; /* 15% smaller: 64px * 0.85 = 54.4px */
+  font-size: 54px;
+  /* 15% smaller: 64px * 0.85 = 54.4px */
   line-height: 1.15;
-  margin: 0 0 16px; /* Consistent spacing */
-  padding-left: 0.1em; /* Compensate for letter-spacing at the end */
+  margin: 0 0 16px;
+  /* Consistent spacing */
+  padding-left: 0.1em;
+  /* Compensate for letter-spacing at the end */
   color: #4C4037;
-  white-space: nowrap; /* Forced to one line on web view */
+  white-space: nowrap;
+  /* Forced to one line on web view */
   text-align: center;
   width: 100%;
   display: block;
@@ -994,7 +1107,8 @@ button {
 
 .hero-title-sub {
   margin: 0 0 8px;
-  padding-left: 0.1em; /* Compensate for letter-spacing */
+  padding-left: 0.1em;
+  /* Compensate for letter-spacing */
   font-family: "Poiret One", "Antonio", system-ui, sans-serif;
   font-weight: 400;
   letter-spacing: 0.1em;
@@ -1007,8 +1121,10 @@ button {
 }
 
 .hero-title-sub-small {
-  margin: 0 0 32px; /* Consistent spacing */
-  padding-left: 0.1em; /* Compensate for letter-spacing */
+  margin: 0 0 32px;
+  /* Consistent spacing */
+  padding-left: 0.1em;
+  /* Compensate for letter-spacing */
   font-family: "Poiret One", "Antonio", system-ui, sans-serif;
   font-weight: 400;
   letter-spacing: 0.1em;
@@ -1020,7 +1136,8 @@ button {
 }
 
 .hero-title-sub-small strong {
-  font-weight: 700; /* Bold text */
+  font-weight: 700;
+  /* Bold text */
 }
 
 .hero-subtitle {
@@ -1029,7 +1146,8 @@ button {
   padding-top: calc(40px + 5vh);
   font-size: 19px;
   line-height: 1.2;
-  color: #003324; /* CI EMERALD - same green as CTA button */
+  color: #003324;
+  /* CI EMERALD - same green as CTA button */
   font-family: "Manrope", system-ui, sans-serif;
   max-width: 800px;
   text-align: center;
@@ -1058,7 +1176,8 @@ button {
   flex-wrap: wrap;
   gap: 12px;
   justify-content: center;
-  margin-bottom: 32px; /* Consistent spacing */
+  margin-bottom: 32px;
+  /* Consistent spacing */
 }
 
 .hero-bullets {
@@ -1073,7 +1192,8 @@ button {
   margin-left: auto;
   margin-right: auto;
   flex-wrap: wrap;
-  padding-bottom: 56px; /* Extra breathing room so bullets don't visually run into next section */
+  padding-bottom: 56px;
+  /* Extra breathing room so bullets don't visually run into next section */
 }
 
 .hero-bullet-item {
@@ -1154,7 +1274,8 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px; /* Space between icon and text */
+  gap: 8px;
+  /* Space between icon and text */
   border-radius: 999px;
   padding: 14px 32px 15px;
   font-size: 16px;
@@ -1207,19 +1328,23 @@ button {
 }
 
 .btn.primary {
-  background: #003324; /* CI EMERALD */
-  color: #FFFFFF; /* CI IVORY */
+  background: #003324;
+  /* CI EMERALD */
+  color: #FFFFFF;
+  /* CI IVORY */
   border: 1px solid rgba(0, 51, 36, 0.3);
   box-shadow: 0 8px 24px rgba(0, 51, 36, 0.25);
   font-weight: 600;
 }
 
 .btn.primary .btn-icon {
-  color: #FFFFFF; /* White icon on green button */
+  color: #FFFFFF;
+  /* White icon on green button */
 }
 
 .btn.primary:hover {
-  background: rgba(0, 51, 36, 0.95); /* Slightly lighter on hover */
+  background: rgba(0, 51, 36, 0.95);
+  /* Slightly lighter on hover */
   transform: translateY(-2px);
   box-shadow: 0 12px 32px rgba(0, 51, 36, 0.35);
   border-color: rgba(0, 51, 36, 0.5);
@@ -1247,8 +1372,10 @@ button {
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 32px; /* Consistent grid gap */
-  margin-top: 0; /* Remove any inconsistent margins */
+  gap: 32px;
+  /* Consistent grid gap */
+  margin-top: 0;
+  /* Remove any inconsistent margins */
 }
 
 .section-cta {
@@ -1270,9 +1397,9 @@ button {
   border: 1px solid rgba(76, 64, 55, 0.08);
   background: #FFFFF0;
   box-shadow: 0 24px 60px rgba(76, 64, 55, 0.1);
-  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), 
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
   cursor: pointer;
 }
 
@@ -1295,8 +1422,10 @@ button {
   width: 32px;
   height: 32px;
   border-radius: 999px;
-  background: rgba(0, 51, 36, 0.1); /* CI EMERALD */
-  border: 1px solid rgba(0, 51, 36, 0.2); /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.1);
+  /* CI EMERALD */
+  border: 1px solid rgba(0, 51, 36, 0.2);
+  /* CI EMERALD */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1313,7 +1442,8 @@ button {
   font-family: "Antonio", system-ui, sans-serif;
   font-size: 20px;
   font-weight: 600;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   letter-spacing: 0.04em;
   text-transform: uppercase;
   flex: 1;
@@ -1328,9 +1458,12 @@ button {
 
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 columns for 2x2 grid */
-  gap: 32px; /* Consistent grid gap */
-  margin-top: 0; /* Remove any inconsistent margins */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* 2 columns for 2x2 grid */
+  gap: 32px;
+  /* Consistent grid gap */
+  margin-top: 0;
+  /* Remove any inconsistent margins */
 }
 
 .service-card {
@@ -1339,9 +1472,9 @@ button {
   border: 1px solid rgba(76, 64, 55, 0.08);
   background: #FFFFF0;
   box-shadow: 0 24px 60px rgba(76, 64, 55, 0.1);
-  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), 
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
   cursor: pointer;
 }
 
@@ -1357,8 +1490,10 @@ button {
   width: 32px;
   height: 32px;
   border-radius: 999px;
-  background: rgba(0, 51, 36, 0.1); /* CI EMERALD */
-  border: 1px solid rgba(0, 51, 36, 0.2); /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.1);
+  /* CI EMERALD */
+  border: 1px solid rgba(0, 51, 36, 0.2);
+  /* CI EMERALD */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1382,10 +1517,12 @@ button {
   font-family: "Antonio", system-ui, sans-serif;
   font-size: 18px;
   font-weight: 600;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   line-height: 1.3;
   flex: 1;
-  transform: translateY(7px); /* Move headline down to align with icon center - compensates for -7px offset */
+  transform: translateY(7px);
+  /* Move headline down to align with icon center - compensates for -7px offset */
 }
 
 .service-card h3 {
@@ -1393,7 +1530,8 @@ button {
   font-family: "Antonio", system-ui, sans-serif;
   font-size: 18px;
   font-weight: 600;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -1410,8 +1548,10 @@ button {
 .before-after-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 32px; /* Consistent grid gap */
-  margin-top: 0; /* Remove inconsistent margin-top */
+  gap: 32px;
+  /* Consistent grid gap */
+  margin-top: 0;
+  /* Remove inconsistent margin-top */
 }
 
 .before-after-item {
@@ -1447,7 +1587,8 @@ button {
   position: absolute;
   top: 16px;
   left: 16px;
-  background: rgba(0, 51, 36, 0.9); /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.9);
+  /* CI EMERALD */
   color: #FFFFF0;
   padding: 6px 12px;
   border-radius: 8px;
@@ -1460,7 +1601,8 @@ button {
 
 .before-after-arrow {
   font-size: 32px;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   font-weight: bold;
   flex-shrink: 0;
   text-align: center;
@@ -1472,7 +1614,8 @@ button {
 
 .before-after-content h3 {
   font-size: 24px;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   margin-bottom: 12px;
   font-weight: 600;
 }
@@ -1513,7 +1656,8 @@ button {
   position: absolute;
   top: 16px;
   left: 16px;
-  background: rgba(0, 51, 36, 0.9); /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.9);
+  /* CI EMERALD */
   color: #FFFFF0;
   padding: 6px 12px;
   border-radius: 8px;
@@ -1528,7 +1672,8 @@ button {
   position: absolute;
   top: 16px;
   right: 16px;
-  background: rgba(0, 51, 36, 0.9); /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.9);
+  /* CI EMERALD */
   color: #FFFFF0;
   padding: 6px 12px;
   border-radius: 8px;
@@ -1633,8 +1778,10 @@ button {
 .process-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 32px; /* Consistent grid gap */
-  margin-top: 0; /* Remove any inconsistent margins */
+  gap: 32px;
+  /* Consistent grid gap */
+  margin-top: 0;
+  /* Remove any inconsistent margins */
 }
 
 .process-step {
@@ -1642,13 +1789,14 @@ button {
   padding: 20px 18px 18px;
   border-radius: 18px;
   border: 1px solid rgba(255, 255, 240, 0.7);
-  background: #FFFFF0; /* Remove gradient, use solid color */
+  background: #FFFFF0;
+  /* Remove gradient, use solid color */
   box-shadow: 0 22px 50px rgba(15, 23, 42, 0.16);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), 
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
   cursor: pointer;
 }
 
@@ -1664,8 +1812,10 @@ button {
   width: 32px;
   height: 32px;
   border-radius: 999px;
-  background: rgba(0, 51, 36, 0.1); /* CI EMERALD */
-  border: 1px solid rgba(0, 51, 36, 0.2); /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.1);
+  /* CI EMERALD */
+  border: 1px solid rgba(0, 51, 36, 0.2);
+  /* CI EMERALD */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1697,8 +1847,10 @@ button {
   font-size: 13px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  background: rgba(0, 51, 36, 0.1); /* CI EMERALD */
-  color: #003324; /* CI EMERALD */
+  background: rgba(0, 51, 36, 0.1);
+  /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   flex-shrink: 0;
 }
 
@@ -1707,7 +1859,8 @@ button {
   font-family: "Antonio", system-ui, sans-serif;
   font-size: 18px;
   font-weight: 600;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   line-height: 1.3;
   flex: 1;
 }
@@ -1722,8 +1875,10 @@ button {
 .reference-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 32px; /* Consistent grid gap */
-  margin-top: 0; /* Remove any inconsistent margins */
+  gap: 32px;
+  /* Consistent grid gap */
+  margin-top: 0;
+  /* Remove any inconsistent margins */
 }
 
 .reference-card {
@@ -1732,9 +1887,9 @@ button {
   background: #FFFFF0;
   box-shadow: 0 24px 60px rgba(76, 64, 55, 0.12);
   overflow: hidden;
-  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), 
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
   cursor: pointer;
 }
 
@@ -1757,7 +1912,8 @@ button {
 }
 
 .reference-card:hover .reference-image img {
-  transform: none; /* Keep stable to prevent gradient visibility issues */
+  transform: none;
+  /* Keep stable to prevent gradient visibility issues */
 }
 
 .reference-content {
@@ -1769,7 +1925,8 @@ button {
   font-family: "Antonio", system-ui, sans-serif;
   font-size: 22px;
   font-weight: 600;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -1791,7 +1948,8 @@ button {
 }
 
 .reference-card strong {
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
 }
 
 .trust-grid {
@@ -1822,15 +1980,19 @@ button {
   width: 9px;
   height: 9px;
   border-radius: 4px;
-  background: #003324; /* CI EMERALD */
+  background: #003324;
+  /* CI EMERALD */
 }
 
 /* Contact
    -------------------------------------------------------------------------- */
 .section-contact {
-  background: #FFFFF0; /* Remove gradient, use solid color */
-  padding: inherit; /* Gleiche Abstände wie .section */
-  margin-bottom: 60px; /* Abstand vom Kontaktformular zum Footer */
+  background: #FFFFF0;
+  /* Remove gradient, use solid color */
+  padding: inherit;
+  /* Gleiche Abstände wie .section */
+  margin-bottom: 60px;
+  /* Abstand vom Kontaktformular zum Footer */
 }
 
 .contact-grid {
@@ -1881,8 +2043,10 @@ button {
 
 .form-row input:focus,
 .form-row textarea:focus {
-  border-color: #003324; /* CI EMERALD */
-  box-shadow: 0 0 0 2px rgba(0, 51, 36, 0.15); /* CI EMERALD */
+  border-color: #003324;
+  /* CI EMERALD */
+  box-shadow: 0 0 0 2px rgba(0, 51, 36, 0.15);
+  /* CI EMERALD */
   background: #FFFFF0;
 }
 
@@ -1940,7 +2104,8 @@ button {
 .faq-icon {
   font-size: 24px;
   font-weight: 300;
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
   transition: transform 0.3s ease;
   flex-shrink: 0;
   width: 24px;
@@ -1999,7 +2164,8 @@ button {
 }
 
 .footer-links a:hover {
-  color: #003324 !important; /* CI EMERALD */
+  color: #003324 !important;
+  /* CI EMERALD */
 }
 
 @media (max-width: 767px) {
@@ -2008,13 +2174,15 @@ button {
     text-align: center;
     gap: 16px;
   }
+
   .footer-links {
     justify-content: center;
   }
 }
 
 .site-footer a {
-  color: #003324; /* CI EMERALD */
+  color: #003324;
+  /* CI EMERALD */
 }
 
 .site-footer a:hover {
@@ -2045,23 +2213,32 @@ button {
 
 [data-animate].is-visible .feature-card:nth-child(1),
 [data-animate].is-visible .service-card:nth-child(1),
-[data-animate].is-visible .reference-card:nth-child(1) { animation-delay: 0.1s; }
+[data-animate].is-visible .reference-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
 
 [data-animate].is-visible .feature-card:nth-child(2),
 [data-animate].is-visible .service-card:nth-child(2),
-[data-animate].is-visible .reference-card:nth-child(2) { animation-delay: 0.2s; }
+[data-animate].is-visible .reference-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
 
 [data-animate].is-visible .feature-card:nth-child(3),
 [data-animate].is-visible .service-card:nth-child(3),
-[data-animate].is-visible .reference-card:nth-child(3) { animation-delay: 0.3s; }
+[data-animate].is-visible .reference-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
 
-[data-animate].is-visible .service-card:nth-child(4) { animation-delay: 0.4s; }
+[data-animate].is-visible .service-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
 
 @keyframes fadeInUp {
   from {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -2071,30 +2248,36 @@ button {
 /* Responsive
    -------------------------------------------------------------------------- */
 @media (min-width: 768px) and (max-width: 1023px) {
+
   /* Sections with equal spacing - divider handles the gap between sections */
   .section {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section:first-of-type {
-    padding-top: 0; /* No padding-top - hero margin-bottom handles spacing */
+    padding-top: 0;
+    /* No padding-top - hero margin-bottom handles spacing */
   }
-  
+
   /* Hero section bottom spacing - doubled */
   .hero {
-    margin-bottom: 144px; /* Doubled: 72px * 2 = 144px */
+    margin-bottom: 144px;
+    /* Doubled: 72px * 2 = 144px */
   }
 
   .hero-bullets {
     padding-bottom: 64px;
   }
-  
+
   .section-alt {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section-contact {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
 
   /* Move CTA below image for \"Handwerk aus Wien\" section on mobile */
@@ -2107,28 +2290,34 @@ button {
     justify-content: center;
     margin-top: 24px;
   }
-  
+
   .section-contact:last-of-type {
-    padding-bottom: 144px; /* Doubled: 72px * 2 = 144px */
-    margin-bottom: 48px; /* Standard spacing for footer */
+    padding-bottom: 144px;
+    /* Doubled: 72px * 2 = 144px */
+    margin-bottom: 48px;
+    /* Standard spacing for footer */
   }
-  
+
   .section:last-of-type {
-    padding-bottom: 144px; /* Doubled: 72px * 2 = 144px */
+    padding-bottom: 144px;
+    /* Doubled: 72px * 2 = 144px */
   }
-  
+
   .section-alt:last-of-type {
-    padding-bottom: 144px; /* Doubled: 72px * 2 = 144px */
+    padding-bottom: 144px;
+    /* Doubled: 72px * 2 = 144px */
   }
-  
+
   /* Decorative divider for tablet - equal spacing above and below */
   .section-divider {
     display: block;
-    padding: 72px 0; /* Doubled: 36px * 2 = 72px - equal spacing above and below divider */
+    padding: 72px 0;
+    /* Doubled: 36px * 2 = 72px - equal spacing above and below divider */
   }
-  
+
   .section-divider::before {
-    width: 180px; /* Slightly smaller for tablet */
+    width: 180px;
+    /* Slightly smaller for tablet */
     height: 18px;
     background-image: url('divider/divider_sections.webp');
     background-size: contain;
@@ -2151,7 +2340,8 @@ button {
   }
 
   .mobile-nav {
-    display: none !important; /* Hide mobile nav completely on tablet/mobile when closed */
+    display: none !important;
+    /* Hide mobile nav completely on tablet/mobile when closed */
     visibility: hidden !important;
     opacity: 0 !important;
     pointer-events: none !important;
@@ -2165,26 +2355,31 @@ button {
   }
 
   .brand-logo-wrapper {
-    height: 28px; /* Increased from 20px */
+    height: 28px;
+    /* Increased from 20px */
     width: 77px;
     background-size: 77px auto;
     background-position: center bottom;
   }
 
   .site-header {
-    background: #FFFFF0 !important; /* Match logo colors */
+    background: #FFFFF0 !important;
+    /* Match logo colors */
   }
-  
+
   .brand-logo-wrapper {
-    filter: none; /* Logo in original green color */
+    filter: none;
+    /* Logo in original green color */
   }
-  
+
   .main-nav a {
-    color: #003324; /* CI EMERALD */
+    color: #003324;
+    /* CI EMERALD */
   }
-  
+
   .burger-line {
-    background: #003324; /* CI EMERALD */
+    background: #003324;
+    /* CI EMERALD */
   }
 
   .hero-content {
@@ -2195,27 +2390,32 @@ button {
   }
 
   .hero-content-wrapper {
-    align-items: center; /* Center content vertically on tablet */
+    align-items: center;
+    /* Center content vertically on tablet */
     justify-content: center;
     padding: 0;
   }
 
   .hero-media {
-    height: 100vh; /* Full screen on mobile */
+    height: 100vh;
+    /* Full screen on mobile */
     inset: 0;
   }
 
   .hero-media img {
-    object-position: center center; /* Center the image */
+    object-position: center center;
+    /* Center the image */
     object-fit: cover;
   }
 
   .hero-overlay {
-    display: block; /* Show overlay on tablet */
+    display: block;
+    /* Show overlay on tablet */
   }
 
   .hero-title-main {
-    font-size: 36px; /* 15% smaller: 42px * 0.85 = 35.7px */
+    font-size: 36px;
+    /* 15% smaller: 42px * 0.85 = 35.7px */
     white-space: normal;
   }
 
@@ -2324,11 +2524,11 @@ button {
   .checklist li {
     font-size: 16px;
   }
-  
+
   .section-cta {
     margin-top: 36px;
   }
-  
+
   .section-cta .btn {
     width: 100%;
     max-width: 280px;
@@ -2374,10 +2574,14 @@ button {
 
 @media (min-width: 1024px) {
   .mobile-nav {
-    display: none !important; /* Completely hide mobile nav on desktop */
-    visibility: hidden !important; /* Also hide from screen readers */
-    opacity: 0 !important; /* Ensure it's not visible */
-    pointer-events: none !important; /* Disable interactions */
+    display: none !important;
+    /* Completely hide mobile nav on desktop */
+    visibility: hidden !important;
+    /* Also hide from screen readers */
+    opacity: 0 !important;
+    /* Ensure it's not visible */
+    pointer-events: none !important;
+    /* Disable interactions */
   }
 
   .hero-content {
@@ -2386,7 +2590,8 @@ button {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    max-width: 1400px; /* Increased to accommodate the one-line title */
+    max-width: 1400px;
+    /* Increased to accommodate the one-line title */
     margin: 0 auto;
   }
 
@@ -2402,11 +2607,11 @@ button {
   .section-intro {
     max-width: 800px;
   }
-  
+
   .section-cta {
     margin-top: 36px;
   }
-  
+
   .section-cta .btn {
     width: 100%;
     max-width: 280px;
@@ -2414,62 +2619,74 @@ button {
 }
 
 @media (max-width: 767px) {
+
   /* Hide web-only line breaks, show mobile-only line breaks */
   .web-only {
     display: none;
   }
-  
+
   .mobile-only {
     display: inline;
   }
-  
+
   /* Sections with equal spacing - divider handles the gap between sections */
   .section {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section:first-of-type {
-    padding-top: 0; /* No padding-top - hero margin-bottom handles spacing */
+    padding-top: 0;
+    /* No padding-top - hero margin-bottom handles spacing */
   }
-  
+
   /* Hero section bottom spacing - doubled */
   .hero {
-    margin-bottom: 96px; /* Doubled: 48px * 2 = 96px */
+    margin-bottom: 96px;
+    /* Doubled: 48px * 2 = 96px */
   }
 
   .hero-bullets {
     padding-bottom: 72px;
   }
-  
+
   .section-alt {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section-contact {
-    padding: 0; /* Remove padding - divider handles spacing */
+    padding: 0;
+    /* Remove padding - divider handles spacing */
   }
-  
+
   .section-contact:last-of-type {
-    padding-bottom: 96px; /* Doubled: 48px * 2 = 96px */
-    margin-bottom: 48px; /* Standard spacing for footer */
+    padding-bottom: 96px;
+    /* Doubled: 48px * 2 = 96px */
+    margin-bottom: 48px;
+    /* Standard spacing for footer */
   }
-  
+
   .section:last-of-type {
-    padding-bottom: 96px; /* Doubled: 48px * 2 = 96px */
+    padding-bottom: 96px;
+    /* Doubled: 48px * 2 = 96px */
   }
-  
+
   .section-alt:last-of-type {
-    padding-bottom: 96px; /* Doubled: 48px * 2 = 96px */
+    padding-bottom: 96px;
+    /* Doubled: 48px * 2 = 96px */
   }
-  
+
   /* Decorative divider for mobile - equal spacing above and below */
   .section-divider {
     display: block;
-    padding: 48px 0; /* Doubled: 24px * 2 = 48px - equal spacing above and below divider */
+    padding: 48px 0;
+    /* Doubled: 24px * 2 = 48px - equal spacing above and below divider */
   }
-  
+
   .section-divider::before {
-    width: 160px; /* Smaller for mobile */
+    width: 160px;
+    /* Smaller for mobile */
     height: 16px;
     background-image: url('divider/divider_sections.webp');
     background-size: contain;
@@ -2536,21 +2753,25 @@ button {
 
   .hero {
     min-height: 100vh;
-    background-color: transparent; /* Remove black background on mobile */
+    background-color: transparent;
+    /* Remove black background on mobile */
   }
 
   .hero-media {
-    height: 100vh; /* Full screen on mobile */
+    height: 100vh;
+    /* Full screen on mobile */
     inset: 0;
   }
 
   .hero-media img {
-    object-position: center center; /* Center the image */
+    object-position: center center;
+    /* Center the image */
     object-fit: cover;
   }
 
   .hero-overlay {
-    display: block; /* Show overlay on tablet */
+    display: block;
+    /* Show overlay on tablet */
   }
 
   .hero-content {
@@ -2559,10 +2780,11 @@ button {
 
   .hero-content-wrapper {
     padding: 0;
-    align-items: center; /* Center content vertically on mobile */
+    align-items: center;
+    /* Center content vertically on mobile */
     justify-content: center;
   }
-  
+
   .hero-content {
     width: 100%;
     max-width: 100%;
@@ -2571,35 +2793,42 @@ button {
   }
 
   .hero-title-main {
-    font-size: 24px; /* 15% smaller: 28px * 0.85 = 23.8px */
+    font-size: 24px;
+    /* 15% smaller: 28px * 0.85 = 23.8px */
     white-space: normal;
   }
 
   .brand-logo-wrapper {
-    height: 24px; /* Increased from 18px */
+    height: 24px;
+    /* Increased from 18px */
     width: 70px;
     background-size: 70px auto;
     background-position: center bottom;
   }
 
   .site-header {
-    background: #FFFFF0 !important; /* Match logo colors */
+    background: #FFFFF0 !important;
+    /* Match logo colors */
   }
-  
+
   .brand-logo-wrapper {
-    filter: none; /* Logo in original green color */
+    filter: none;
+    /* Logo in original green color */
   }
-  
+
   .main-nav a {
-    color: #003324; /* CI EMERALD */
+    color: #003324;
+    /* CI EMERALD */
   }
-  
+
   .burger-line {
-    background: #003324; /* CI EMERALD */
+    background: #003324;
+    /* CI EMERALD */
   }
 
   .mobile-nav {
-    display: none !important; /* Hide mobile nav completely on mobile when closed */
+    display: none !important;
+    /* Hide mobile nav completely on mobile when closed */
     visibility: hidden !important;
     opacity: 0 !important;
     pointer-events: none !important;
@@ -2618,7 +2847,8 @@ button {
 
   .hero-title-sub-small {
     font-size: 14px;
-    margin-bottom: 32px; /* Consistent spacing to CTA */
+    margin-bottom: 32px;
+    /* Consistent spacing to CTA */
   }
 
   .hero-subtitle {
@@ -2630,13 +2860,15 @@ button {
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
-    margin-bottom: 32px; /* Same spacing as subheadline to CTA */
+    margin-bottom: 32px;
+    /* Same spacing as subheadline to CTA */
   }
 
   .hero-bullets {
     flex-direction: column;
     align-items: center;
-    margin-top: 0; /* Remove top margin, rely on CTA bottom margin for spacing */
+    margin-top: 0;
+    /* Remove top margin, rely on CTA bottom margin for spacing */
   }
 
   .hero-bullet-item {
@@ -2650,7 +2882,8 @@ button {
   }
 
   .section-intro {
-    margin-bottom: 48px; /* Consistent spacing across all breakpoints */
+    margin-bottom: 48px;
+    /* Consistent spacing across all breakpoints */
   }
 
   .section-intro h2 {
@@ -2743,13 +2976,13 @@ button {
   .service-card,
   .process-step,
   .reference-card {
-    background: linear-gradient(to bottom, 
-                rgba(0, 51, 36, 0) 0%, 
-                rgba(0, 51, 36, 0) 40%,
-                rgba(0, 51, 36, 0.03) 50%,
-                rgba(0, 51, 36, 0) 60%,
-                rgba(0, 51, 36, 0) 100%),
-                #FFFFF0;
+    background: linear-gradient(to bottom,
+        rgba(0, 51, 36, 0) 0%,
+        rgba(0, 51, 36, 0) 40%,
+        rgba(0, 51, 36, 0.03) 50%,
+        rgba(0, 51, 36, 0) 60%,
+        rgba(0, 51, 36, 0) 100%),
+      #FFFFF0;
   }
 
   .reference-grid {
@@ -2763,11 +2996,11 @@ button {
   .checklist li {
     font-size: 15px;
   }
-  
+
   .section-cta {
     margin-top: 32px;
   }
-  
+
   .section-cta .btn {
     width: 100%;
     max-width: 280px;
@@ -2784,7 +3017,8 @@ button {
   }
 
   .section-grid {
-    gap: 32px; /* Consistent grid gap across all breakpoints */
+    gap: 32px;
+    /* Consistent grid gap across all breakpoints */
   }
 
   .feature-grid {
@@ -2809,4 +3043,45 @@ button {
   }
 }
 
+/* Text Highlight Utility */
+.text-highlight {
+  color: #C5A059;
+}
 
+/* Parallax Separator */
+.parallax-separator {
+  width: 100%;
+  height: 30vh;
+  min-height: 250px;
+  background-image: url('parallax.webp');
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+  margin-top: 96px;
+  /* Uniform spacing from CTA above */
+  margin-bottom: 96px;
+  /* Uniform spacing from headline below */
+}
+
+/* Overlay for premium feel */
+.parallax-separator::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.05);
+  pointer-events: none;
+}
+
+/* Mobile/Tablet adjustments: Disable fixed attachment for performance/support */
+@media (max-width: 1024px) {
+  .parallax-separator {
+    background-attachment: scroll;
+    background-position: center center;
+  }
+}
