@@ -759,8 +759,7 @@ button {
 }
 
 .main-nav a {
-  font-size: 10.35px;
-  /* 15% bigger: 9px * 1.15 = 10.35px */
+  font-size: 12.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #000000;
@@ -786,8 +785,8 @@ button {
 
 /* Kontakt CTA button in header */
 .main-nav .btn {
-  padding: 6px 20px 7px;
-  font-size: 10.35px;
+  padding: 8px 24px 9px;
+  font-size: 12.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   border-radius: 999px;
@@ -3083,5 +3082,15 @@ button {
   .parallax-separator {
     background-attachment: scroll;
     background-position: center center;
+  }
+}
+
+/* Desktop: process cards 4-col, about grid 3-col */
+@media (min-width: 768px) {
+  #prozess .before-after-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+  #why-juma .section-media[style*="grid"] {
+    grid-template-columns: repeat(3, 1fr) !important;
   }
 }
